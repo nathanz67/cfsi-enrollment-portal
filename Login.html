@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css">
+  <title>CFSI Online Enrollment - Log in</title>
+</head>
+<body id="ios2">
+  <div class="gjs-row" id="iz9um">
+
+    <!-- LEFT CARD: Welcome message and school branding -->
+    <div class="gjs-cell" id="iyhti">
+      <div class="gjs-row" id="i7rxo">
+        <div class="gjs-cell" id="ibo7s">
+          <img id="ibq59" src="./images/image_2.png" alt="CFSI logo">
+          <div id="iqnlg">ⓒCFSI</div>
+        </div>
+      </div>
+
+      <div id="i5awi">Welcome, Student</div>
+
+      <div id="igyty">
+        <p id="id021">
+          Continue your academic journey with easy access to your personal student portal. Log in to review your enrollment status, <br>
+          check important announcements, and keep track of your submitted information. Our platform makes it <br> 
+          easier to stay updated and connected with your school's enrollment process anytime.
+        </p>
+      </div>
+
+      <div id="iuizj">
+        <strong>CHILDREN OF FATIMA SCHOOL INC. &bull; EST. 1995</strong>
+      </div>
+    </div>
+
+    <!-- RIGHT CARD: School mark and log-in area -->
+    <div class="gjs-cell" id="iqwa5">
+      <div class="gjs-row" id="iu4oe">
+        <div class="gjs-cell" id="iu3b6">
+          <img id="ivyow" src="./images/image_3.png" alt="Children of Fatima school emblem">
+          <div id="i42f1" style="margin-bottom: 20px; font-size: 40px;">Welcome Back.</div>
+        </div>
+      </div>
+
+      <div class="gjs-row" id="i5hvk">
+        <div class="gjs-cell sign-input" id="i4xzo">
+          <form class="signup-form" id="loginForm">
+            <h4 class="form-section">Student Credentials</h4>
+
+            <input type="email" name="email" placeholder="Email" autocomplete="email" required>
+
+            <div class="password-wrapper">
+              <input type="password" id="loginPassword" name="password"
+                placeholder="Password" autocomplete="current-password" required>
+              <button type="button" class="toggle-password" data-target="loginPassword" aria-label="Show password">
+                <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                  stroke-linecap="round" stroke-linejoin="round">
+                  <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/>
+                  <circle cx="12" cy="12" r="3"/>
+                </svg>
+              </button>
+            </div>
+
+            <button type="submit" class="signup-button">Log In</button>
+
+            <p class="account-switch">
+              Don't have an account? <a href="index.html">Sign up</a> &bull; Faculty? <a href="./Teacher/index.html">Teachers Portal</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CUSTOM ALERT MODAL -->
+  <div class="alert-overlay" id="alertOverlay">
+    <div class="alert-box" role="alertdialog" aria-modal="true" aria-labelledby="alertTitle">
+      <div class="alert-icon" id="alertIcon">!</div>
+      <h3 id="alertTitle">Notice</h3>
+      <p id="alertMessage">Alert message goes here.</p>
+      <button type="button" id="alertClose">Continue</button>
+    </div>
+  </div>
+
+  <script src="java/script.js"></script>
+  <script src="java/auth.js"></script>
+</body>
+</html>

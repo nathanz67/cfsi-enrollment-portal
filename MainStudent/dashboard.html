@@ -1,0 +1,124 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/dashboard.css">
+  <title>CFSI Student Portal</title>
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="brand">
+      <img src="./images/image_2.png" alt="CFSI logo">
+      <span>CFSI Student Portal</span>
+    </div>
+    <div class="user">
+      <span id="userChip"></span>
+      <a class="logout" href="../Login.html">Log out</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Welcome -->
+    <section class="hero">
+      <p class="eyebrow">Children of Fatima School Inc. &bull; Est. 1995</p>
+      <h1>Hello, <span id="firstName">Student</span>.</h1>
+      <p class="sub">Track your enrollment and submit your requirements in one place.</p>
+    </section>
+
+    <div class="grid">
+      <!-- Enrollment status -->
+      <section class="card status">
+        <h2>Enrollment status</h2>
+        <ol class="tracker" id="tracker">
+          <li data-n="1">Application</li>
+          <li data-n="2">Requirements</li>
+          <li data-n="3">Review</li>
+          <li data-n="4">Enrolled</li>
+        </ol>
+        <p id="statusText"></p>
+      </section>
+
+      <!-- Requirements -->
+      <section class="card docs">
+        <h2>Requirements</h2>
+        <div class="bar"><span id="barFill"></span></div>
+        <p class="count" id="docCount"></p>
+        <ul class="doc-list" id="docList"></ul>
+      </section>
+
+      <!-- Profile -->
+      <section class="card profile">
+        <div class="card-head">
+          <h2>Student profile</h2>
+          <button type="button" class="edit-btn" id="editProfileBtn">Edit</button>
+        </div>
+
+        <dl id="profileView">
+          <dt>Full name</dt><dd data-field="fullName"></dd>
+          <dt>LRN</dt><dd data-field="lrn"></dd>
+          <dt>Mobile Number</dt><dd data-field="mobile"></dd>
+          <dt>Grade level</dt><dd data-field="gradeText"></dd>
+          <dt>Strand</dt><dd data-field="strand"></dd>
+          <dt>Email</dt><dd data-field="email"></dd>
+        </dl>
+
+        <form class="profile-form" id="profileForm" hidden>
+          <label class="field-group">
+            <span>First name</span>
+            <input type="text" id="editFirstName" required>
+          </label>
+          <label class="field-group">
+            <span>Middle name</span>
+            <input type="text" id="editMiddleName" placeholder="Optional">
+          </label>
+          <label class="field-group">
+            <span>Last name</span>
+            <input type="text" id="editLastName" required>
+          </label>
+          <label class="field-group">
+            <span>LRN</span>
+            <input type="text" id="editLrn" inputmode="numeric" maxlength="12" required>
+          </label>
+          <label class="field-group">
+            <span>Mobile number</span>
+            <input type="tel" id="editMobile" inputmode="tel" pattern="(09|\+639)[0-9]{9}" placeholder="09123456789" required>
+          </label>
+          <label class="field-group">
+            <span>Grade level</span>
+            <select id="editGrade" required>
+              <option value="">Select grade</option>
+              <option value="11">Grade 11</option>
+              <option value="12">Grade 12</option>
+            </select>
+          </label>
+          <label class="field-group">
+            <span>Strand</span>
+            <select id="editStrand" required>
+              <option value="">Select strand</option>
+              <option value="ICT">ICT – Information &amp; Communications Technology</option>
+              <option value="ABM">ABM – Accountancy, Business &amp; Management</option>
+              <option value="HUMSS">HUMSS – Humanities &amp; Social Sciences</option>
+            </select>
+          </label>
+          <label class="field-group">
+            <span>Email</span>
+            <input type="email" id="editEmail" required>
+          </label>
+
+          <p class="profile-msg" id="profileMsg" aria-live="polite"></p>
+
+          <div class="profile-actions">
+            <button type="submit" class="save-btn">Save changes</button>
+            <button type="button" class="cancel-btn" id="cancelProfileBtn">Cancel</button>
+          </div>
+        </form>
+      </section>
+    </div>
+  </main>
+
+  <script src="../java/auth.js"></script>
+  <script src="java/dashboard.js"></script>
+</body>
+</html>

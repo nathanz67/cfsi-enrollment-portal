@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/teacher-dashboard.css">
+  <title>CFSI Faculty Portal</title>
+</head>
+<body>
+  <!-- Top bar -->
+  <header class="topbar">
+    <div class="brand">
+      <img src="./image/image_2.png" alt="CFSI logo">
+      <span>CFSI Faculty Portal</span>
+    </div>
+    <div class="user">
+      <span id="userChip"></span>
+      <a class="logout" id="logoutLink" href="../index.html">Log out</a>
+    </div>
+  </header>
+
+  <main>
+    <!-- Welcome -->
+    <section class="hero">
+      <p class="eyebrow">Children of Fatima School Inc. &bull; Faculty</p>
+      <h1>Hello, <span id="teacherName">Teacher</span>.</h1>
+      <p class="sub">Review student applications, check their requirements, and approve enrollments.</p>
+    </section>
+
+    <!-- Numbers -->
+    <section class="stats">
+      <div class="stat"><span id="statTotal">0</span><p>Total applicants</p></div>
+      <div class="stat"><span id="statWaiting">0</span><p>Waiting for documents</p></div>
+      <div class="stat"><span id="statReady">0</span><p>Ready for review</p></div>
+      <div class="stat"><span id="statApproved">0</span><p>Approved</p></div>
+    </section>
+
+    <!-- Applications -->
+    <section class="card">
+      <h2>Student applications</h2>
+      <div class="toolbar">
+        <input type="search" id="search" placeholder="Search name, LRN or email" aria-label="Search students">
+        <select id="statusFilter" aria-label="Filter by status">
+          <option value="">All statuses</option>
+          <option value="waiting">Waiting for documents</option>
+          <option value="ready">Ready for review</option>
+          <option value="approved">Approved</option>
+          <option value="rejected">Rejected</option>
+        </select>
+        <select id="gradeFilter" aria-label="Filter by grade">
+          <option value="">All grades</option>
+          <option value="11">Grade 11</option>
+          <option value="12">Grade 12</option>
+        </select>
+        <button type="button" class="btn ghost" id="exportBtn">Export CSV</button>
+        <button type="button" class="btn ghost" id="demoBtn">Load demo students</button>
+        <button type="button" class="btn danger" id="clearDemoBtn">Clear demo data</button>
+      </div>
+
+      <div class="table-wrap">
+        <table>
+          <thead>
+            <tr><th>Student</th><th>LRN</th><th>Grade &amp; strand</th><th>Documents</th><th>Status</th><th>Actions</th></tr>
+          </thead>
+          <tbody id="rows"></tbody>
+        </table>
+      </div>
+      <p class="empty" id="empty"></p>
+    </section>
+  </main>
+
+  <!-- Student details -->
+  <div class="modal" id="modal" aria-hidden="true">
+    <div class="modal-box" role="dialog" aria-modal="true" aria-labelledby="mTitle">
+      <h3 id="mTitle"></h3>
+      <dl id="mProfile"></dl>
+      <h4>Requirements</h4>
+      <ul id="mDocs"></ul>
+      <div class="modal-actions" id="mActions"></div>
+    </div>
+  </div>
+
+  <div class="toast" id="toast" role="status"></div>
+
+  <script src="javaT/teacher-auth.js"></script>
+  <script src="javaT/teacher-dashboard.js"></script>
+</body>
+</html>

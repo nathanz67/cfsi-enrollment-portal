@@ -1,0 +1,174 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/style.css">
+  <title>CFSI Online Enrollment</title>
+</head>
+<body id="ios2">
+  <div class="gjs-row" id="iz9um">
+
+    <!-- LEFT CARD: Welcome message and school branding -->
+    <div class="gjs-cell" id="iyhti">
+      <div class="gjs-row" id="i7rxo">
+        <div class="gjs-cell" id="ibo7s">
+          <img id="ibq59" src="./images/image_2.png" alt="CFSI logo">
+          <div id="iqnlg">ⓒCFSI</div>
+        </div>
+      </div>
+
+      <div id="i5awi">Welcome, Student</div>
+
+      <div id="igyty">
+        <p id="id021">
+          Start your enrollment journey with ease through our online registration platform. Create your student account, provide the necessary<br>
+          personal information, and submit your enrollment details. Our system helps make registration simpler, faster, and more <br>
+          convenient by keeping your information organized in one secure place.
+        </p>
+      </div>
+
+      <div id="iuizj">
+        <strong>CHILDREN OF FATIMA SCHOOL INC. &bull; EST. 1995</strong>
+      </div>
+    </div>
+
+    <!-- RIGHT CARD: School mark and sign-up area -->
+    <div class="gjs-cell" id="iqwa5">
+      <div class="gjs-row" id="iu4oe">
+        <div class="gjs-cell" id="iu3b6">
+          <img id="ivyow" src="./images/image_3.png" alt="Children of Fatima school emblem">
+          <div id="i42f1">Create an Account.</div>
+        </div>
+      </div>
+
+      <div class="gjs-row" id="i5hvk">
+        <div class="gjs-cell sign-input" id="i4xzo">
+          <form class="signup-form" id="signupForm">
+
+            <!-- Progress -->
+            <div class="step-indicator">
+              <div class="step-bars" aria-hidden="true">
+                <span class="step-bar done"></span>
+                <span class="step-bar"></span>
+              </div>
+              <p id="stepLabel">Step 1 of 2</p>
+            </div>
+
+            <!-- STEP 1: Student information -->
+            <div class="form-step active" id="step1">
+              <h4 class="form-section">Student information</h4>
+
+              <div class="name-fields">
+                <input type="text" name="firstName" placeholder="First name" autocomplete="given-name" required>
+                <input type="text" name="lastName" placeholder="Last name" autocomplete="family-name" required>
+              </div>
+
+              <div class="name-fields">
+                <input type="text" name="middleName" placeholder="Middle name (optional)" autocomplete="additional-name">
+                <input type="text" name="birthDate" class="date-field" placeholder="Date of birth" autocomplete="bday" required>
+              </div>
+
+              <div class="name-fields">
+                <input type="text" name="lrn" placeholder="LRN (12 digits)" inputmode="numeric"
+                  maxlength="12" pattern="[0-9]{12}" title="Enter your 12-digit Learner Reference Number" required>
+                <input type="tel" name="mobile" placeholder="Mobile number" autocomplete="tel"
+                  pattern="(09|\+639)[0-9]{9}" title="Use a Philippine mobile number, e.g. 09123456789" required>
+              </div>
+
+              <fieldset class="grade-picker">
+                <legend>Grade level</legend>
+                <div class="grade-options">
+                  <label class="grade-option">
+                    <input type="radio" name="gradeLevel" value="11" required>
+                    <span class="grade-box">
+                      <span class="grade-word">Grade</span>
+                      <span class="grade-num">11</span>
+                    </span>
+                  </label>
+                  <label class="grade-option">
+                    <input type="radio" name="gradeLevel" value="12">
+                    <span class="grade-box">
+                      <span class="grade-word">Grade</span>
+                      <span class="grade-num">12</span>
+                    </span>
+                  </label>
+                </div>
+              </fieldset>
+
+              <select name="strand" id="strand" aria-label="Strand" required>
+                <option value="" disabled selected>Strand</option>
+                <option value="ICT">ICT – Information &amp; Communications Technology</option>
+                <option value="ABM">ABM – Accountancy, Business &amp; Management</option>
+                <option value="HUMSS">HUMSS – Humanities &amp; Social Sciences</option>
+              </select>
+
+              <button type="button" class="signup-button" id="nextBtn">Next</button>
+            </div>
+
+            <!-- STEP 2: Account details -->
+            <div class="form-step" id="step2">
+              <h4 class="form-section">Account details</h4>
+
+              <input type="email" name="email" placeholder="Email" autocomplete="email" required>
+
+              <div class="password-wrapper">
+                <input type="password" id="password" name="password"
+                  placeholder="Create a password (8+ characters)" minlength="8" autocomplete="new-password" required>
+                <button type="button" class="toggle-password" data-target="password" aria-label="Show password">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                  </svg>
+                </button>
+              </div>
+
+              <div class="password-wrapper">
+                <input type="password" id="confirmPassword" name="confirmPassword"
+                  placeholder="Confirm password" minlength="8" autocomplete="new-password" required>
+                <button type="button" class="toggle-password" data-target="confirmPassword" aria-label="Show password">
+                  <svg viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.7"
+                    stroke-linecap="round" stroke-linejoin="round">
+                    <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/>
+                    <circle cx="12" cy="12" r="3"/>
+                  </svg>
+                </button>
+              </div>
+
+              <label class="terms-checkbox">
+                <input type="checkbox" id="terms" required>
+                <span class="custom-check"></span>
+                <span>I agree to the <a href="#" target="_blank">Terms &amp; Conditions</a></span>
+              </label>
+
+              <div class="step-actions">
+                <button type="button" class="back-button" id="backBtn">Back</button>
+                <button type="submit" class="signup-button">Create Account</button>
+              </div>
+            </div>
+
+            <p class="account-switch">
+              Have an account? <a href="Login.html">Log in</a> &bull; Faculty? <a href="./Teacher/index.html">Teachers Portal</a>
+            </p>
+          </form>
+        </div>
+      </div>
+    </div>
+
+  </div>
+
+  <!-- CUSTOM ALERT MODAL -->
+  <div class="alert-overlay" id="alertOverlay">
+    <div class="alert-box" role="alertdialog" aria-modal="true" aria-labelledby="alertTitle">
+      <div class="alert-icon" id="alertIcon">!</div>
+      <h3 id="alertTitle">Notice</h3>
+      <p id="alertMessage">Alert message goes here.</p>
+      <button type="button" id="alertClose">Continue</button>
+    </div>
+  </div>
+
+  <script src="java/script.js"></script>
+  <script src="java/auth.js"></script>
+</body>
+</html>

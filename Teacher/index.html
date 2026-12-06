@@ -1,0 +1,83 @@
+<!doctype html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="stylesheet" href="./css/teacher-style.css">
+  <title>CFSI Faculty Portal - Log In</title>
+</head>
+<body id="ios2">
+  <div class="gjs-row WHoleCell" id="i1w4">
+
+    <!-- LEFT SIDE: Faculty welcome & branding -->
+    <div class="gjs-cell leftCardT" id="i6pu">
+      <div class="top-brand">
+        <img class="brand-logo" src="./image/image_2.png" width="74" height="70" alt="CFSI logo">
+        <span class="brand-tag">ⓒCFSI &bull; FACULTY</span>
+      </div>
+
+      <div class="welcome-group">
+        <h1 class="welcome-title">Welcome,<br>Teacher</h1>
+        <p class="welcome-desc">
+          Manage your classes, review student enrollment applications, verify submitted requirements, and monitor
+          section rosters in one secure faculty workspace. Stay organized throughout
+          the term with streamlined tracking, faster record updates, and clear
+          visibility into your assigned students whenever you need it.
+        </p>
+      </div>
+
+      <div class="footer-brand">
+        <strong>CHILDREN OF FATIMA SCHOOL INC. &bull; EST. 1995</strong>
+      </div>
+    </div>
+
+    <!-- RIGHT CARD: Teacher log-in form -->
+    <div class="gjs-cell rightCardT" id="igtb">
+      <div class="card-header">
+        <img class="card-emblem" src="./image/image_3.png" width="210" alt="Children of Fatima school emblem">
+        <h2 class="card-title">Faculty Log In.</h2>
+      </div>
+
+      <form class="teacher-form" id="teacherLoginForm">
+        <h4 class="form-section">Teacher credentials</h4>
+
+        <input type="text" name="facultyId" placeholder="Faculty ID or School Email" autocomplete="username" required>
+
+        <div class="password-wrapper">
+          <input type="password" id="teacherPassword" name="password" placeholder="Password" autocomplete="current-password" required>
+          <button type="button" class="toggle-password" data-target="teacherPassword" aria-label="Show password">
+            <svg viewBox="0 0 24 24" width="19" height="19" fill="none" stroke="currentColor" stroke-width="1.7" stroke-linecap="round" stroke-linejoin="round">
+              <path d="M2 12s3.6-7 10-7 10 7 10 7-3.6 7-10 7S2 12 2 12Z"/>
+              <circle cx="12" cy="12" r="3"/>
+            </svg>
+          </button>
+        </div>
+
+        <button type="submit" class="submit-button">Log In</button>
+
+        <p class="portal-switch">
+          Demo account: <b>teacher@cfsieducation.com</b> / <b>cfimabalacat</b>
+        </p>
+
+        <p class="portal-switch">
+          Are you a student? <a href="../Login.html">Go to Students Portal</a>
+        </p>
+      </form>
+    </div>
+
+  </div>
+
+  <!-- CUSTOM ALERT MODAL -->
+  <div class="alert-overlay" id="alertOverlay">
+    <div class="alert-box" role="alertdialog" aria-modal="true" aria-labelledby="alertTitle">
+      <div class="alert-icon" id="alertIcon">!</div>
+      <h3 id="alertTitle">Notice</h3>
+      <p id="alertMessage">Alert message goes here.</p>
+      <button type="button" id="alertClose">Continue</button>
+    </div>
+  </div>
+
+  <script src="./javaT/teacher-auth.js"></script>
+  <script src="./javaT/scriptTeach.js"></script>
+</body>
+</html>
