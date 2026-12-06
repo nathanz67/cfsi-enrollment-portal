@@ -72,11 +72,11 @@ body {
 }
 
 #i5awi {
-  margin-top: 135px;
-  margin-bottom: 14px;
+  margin-top: 110px;
+  margin-bottom: 12px;
   padding: 10px 10px 0 30px;
   font-family: "Fraunces", Georgia, "Times New Roman", serif;
-  font-size: 114px;
+  font-size: clamp(72px, 7.5vw, 114px);
   font-weight: 700;
   line-height: 1;
   letter-spacing: -3px;
@@ -106,10 +106,17 @@ body {
 /* RIGHT CARD: Form section */
 #iqwa5 {
   flex-basis: 51%;
+  height: 100%;
+  overflow-y: auto;
   background: #f2f0d8;
   border-radius: 12px 0 0 12px;
   color: #14294a;
   animation: slideInRight 0.7s ease 0.15s backwards;
+}
+
+#iu4oe {
+  padding-top: 4px;
+  padding-bottom: 0;
 }
 
 #iu3b6 {
@@ -117,17 +124,18 @@ body {
   flex-direction: column;
   justify-content: flex-start;
   align-items: center;
+  min-height: auto;
 }
 
 #ivyow {
-  width: 261px;
-  margin: 0 0 -27px;
+  width: 220px;
+  margin: 0 0 -22px;
 }
 
 #i42f1 {
-  padding: 10px;
+  padding: 6px 10px;
   font-family: "Fraunces", Georgia, "Times New Roman", serif;
-  font-size: 35px;
+  font-size: 32px;
   font-weight: 700;
   letter-spacing: 1px;
 }
@@ -136,6 +144,8 @@ body {
   flex-direction: column;
   justify-content: flex-start;
   min-height: auto;
+  padding-top: 4px;
+  padding-bottom: 18px;
 }
 
 /* =====================================================
@@ -146,20 +156,21 @@ body {
   width: 100%;
   max-width: 460px;
   margin: 0 auto;
-  padding: 6px 20px 10px;
+  padding: 4px 20px 8px;
+  min-height: auto;
 }
 
 .signup-form {
   display: flex;
   flex-direction: column;
-  gap: 14px;
+  gap: 11px;
   width: 100%;
 }
 
 .name-fields {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 14px;
+  gap: 12px;
 }
 
 .signup-form input[type="text"],
@@ -168,7 +179,7 @@ body {
 .signup-form input[type="tel"],
 .signup-form input[type="date"] {
   width: 100%;
-  height: 48px;
+  height: 44px;
   padding: 0 15px;
   border: 1px solid transparent;
   border-radius: 7px;
@@ -228,7 +239,7 @@ body {
 .form-step {
   display: none;
   flex-direction: column;
-  gap: 14px;
+  gap: 11px;
 }
 
 .form-step.active {
@@ -239,7 +250,7 @@ body {
 .step-actions {
   display: grid;
   grid-template-columns: 1fr 2fr;
-  gap: 14px;
+  gap: 12px;
 }
 
 .step-actions .signup-button {
@@ -247,7 +258,7 @@ body {
 }
 
 .back-button {
-  height: 46px;
+  height: 44px;
   border: 1.5px solid #14294a;
   border-radius: 7px;
   background: transparent;
@@ -264,7 +275,7 @@ body {
 }
 
 .form-section {
-  margin: 6px 0 -2px;
+  margin: 2px 0 -2px;
   color: #14294a;
   font-size: 13px;
   font-weight: 700;
@@ -277,7 +288,7 @@ body {
 /* Strand dropdown */
 .signup-form select {
   width: 100%;
-  height: 48px;
+  height: 44px;
   padding: 0 42px 0 15px;
   border: 1px solid transparent;
   border-radius: 7px;
@@ -314,7 +325,7 @@ body {
 }
 
 .grade-picker legend {
-  margin-bottom: 8px;
+  margin-bottom: 6px;
   padding: 0;
   color: #14294a;
   font-size: 12px;
@@ -324,7 +335,7 @@ body {
 .grade-options {
   display: grid;
   grid-template-columns: 1fr 1fr;
-  gap: 14px;
+  gap: 12px;
 }
 
 .grade-option {
@@ -346,7 +357,7 @@ body {
   align-items: center;
   justify-content: center;
   gap: 2px;
-  height: 74px;
+  height: 64px;
   border: 1px solid transparent;
   border-radius: 7px;
   background: #14294a;
@@ -359,7 +370,7 @@ body {
 }
 
 .grade-num {
-  font-size: 26px;
+  font-size: 24px;
   font-weight: 700;
   line-height: 1;
 }
@@ -471,8 +482,8 @@ body {
 /* Primary action button */
 .signup-button {
   width: 100%;
-  height: 46px;
-  margin-top: 5px;
+  height: 44px;
+  margin-top: 2px;
   border: none;
   border-radius: 7px;
   background: #4fa3ba;
@@ -495,7 +506,7 @@ body {
 
 /* Account & portal switch links */
 .account-switch {
-  margin: 8px 0 0;
+  margin: 4px 0 0;
   text-align: center;
   font-size: 11.5px;
   line-height: 1.4;
@@ -648,6 +659,11 @@ body {
   #iz9um {
     height: auto;
     overflow-y: auto;
+  }
+
+  #iqwa5 {
+    height: auto;
+    overflow-y: visible;
   }
 
   .gjs-row {
